@@ -29,7 +29,7 @@ st.set_page_config(
     page_icon="📄",
     layout="wide",
 )
-
+ 
 # ---------------------------------------------------------------------------
 # Custom CSS
 # ---------------------------------------------------------------------------
@@ -62,7 +62,7 @@ with st.sidebar:
     st.header("🏷️ Entity Labels")
     for label, color in ENTITY_COLORS.items():
         st.markdown(
-            f'<span style="background-color:{color};padding:2px 8px;'
+            f'<span style="color:#000;background-color:{color};padding:2px 8px;'
             f'border-radius:4px;margin:2px;display:inline-block;">'
             f"{label}</span>",
             unsafe_allow_html=True,
@@ -136,7 +136,7 @@ if analyze_btn:
             }
             html = displacy.render(doc, style="ent", options=options)
             st.markdown(
-                f'<div style="background:#FAFAFA;padding:16px;border-radius:8px;'
+                f'<div style="background:#FAFAFA;color:#333;padding:16px;border-radius:8px;'
                 f'line-height:2.2;font-size:15px;">{html}</div>',
                 unsafe_allow_html=True,
             )
